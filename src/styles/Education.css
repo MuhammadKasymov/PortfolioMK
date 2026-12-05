@@ -1,0 +1,13 @@
+.education-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; max-width: 900px; margin-inline: auto; }
+.education-card { display: grid; align-content: start; gap: 12px; padding: 32px; }
+.education-card > svg { margin-block-end: 4px; color: var(--muted); }
+.education-card h3 { font-size: 1.125rem; line-height: 1.4; font-weight: 650; }
+.education-card p, .language-list { color: var(--muted); }
+.language-list { display: grid; gap: 6px; list-style: none; padding: 0; }
+.language-list li { display: flex; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; }
+.language-list strong { font-weight: 550; }
+
+@media (max-width: 759px) {
+  .education-grid { grid-template-columns: 1fr; gap: 24px; }
+  .education-card { padding: 24px; }
+}

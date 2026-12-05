@@ -1,0 +1,14 @@
+.portrait-about { width: min(100% - 40px, 400px); margin-inline-start: 32px; }
+.portrait-about img { height: auto; aspect-ratio: 400 / 480; object-position: center 51%; border-color: var(--tint); }
+.portrait-about::before { inset: 40px 40px -32px -32px; }
+
+.about-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: start; }
+.about-content h3 { margin-block-end: 20px; font-size: clamp(1.5rem, 2.5vw, 1.875rem); letter-spacing: -.025em; line-height: 1.25; }
+.about-content p { color: var(--muted); }
+.about-content p + p { margin-block-start: 16px; }
+
+@media (max-width: 759px) {
+  .about-grid { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .portrait-about::before { inset: 20px -12px -12px; }
+  .portrait-about { justify-self: center; width: min(320px, 100% - 32px); margin-inline-start: 0; }
+}

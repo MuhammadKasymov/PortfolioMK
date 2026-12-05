@@ -1,0 +1,52 @@
+.site-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 10;
+  background: color-mix(in srgb, var(--page) 94%, transparent);
+  backdrop-filter: blur(12px);
+  border-block-end: 1px solid color-mix(in srgb, var(--border) 55%, transparent);
+}
+
+.header-inner, .desktop-header, .desktop-header nav, .header-actions {
+  display: flex;
+  align-items: center;
+}
+
+.header-inner { justify-content: space-between; min-height: calc(var(--header-height) - 1px); }
+.logo { font-size: 1.875rem; line-height: 1.2; letter-spacing: -.075em; font-weight: 750; white-space: nowrap; }
+.desktop-header, .desktop-header nav { gap: 24px; }
+.desktop-header nav, .mobile-nav { color: var(--muted); font-weight: 500; }
+.desktop-header nav a:hover, .mobile-nav a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 4px; }
+.header-actions { gap: 12px; border-inline-start: 1px solid var(--border); padding-inline-start: 20px; }
+
+.menu-button { display: none; }
+.mobile-menu { display: none; }
+
+@media (max-width: 759px) {
+  .desktop-header { display: none; }
+  .menu-button { display: inline-grid; }
+  html:has(.mobile-menu[open]) { overflow: hidden; }
+  .mobile-menu[open] {
+    display: block;
+    position: fixed;
+    inset: 0 0 0 auto;
+    width: min(320px, 100% - 32px);
+    max-width: none;
+    height: 100%;
+    max-height: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    color: var(--text);
+    background: var(--page);
+    box-shadow: var(--shadow);
+  }
+  .mobile-menu::backdrop { background: #11182780; backdrop-filter: blur(3px); }
+  .mobile-menu-header, .mobile-nav, .mobile-menu-actions { padding: 16px; }
+  .mobile-menu-header { display: flex; align-items: center; justify-content: space-between; border-block-end: 1px solid var(--border); }
+  .mobile-nav { display: grid; gap: 16px; border-block-end: 1px solid var(--border); }
+  .mobile-nav a { width: fit-content; }
+  .mobile-menu-actions { display: grid; gap: 16px; }
+  .mobile-theme { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; color: var(--muted); text-align: start; cursor: pointer; }
+  .mobile-theme:hover { color: var(--text); }
+}

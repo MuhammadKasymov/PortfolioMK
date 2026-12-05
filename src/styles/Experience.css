@@ -1,0 +1,18 @@
+.experience-list { display: grid; gap: 32px; max-width: 900px; margin-inline: auto; }
+.experience-card { display: grid; grid-template-columns: 152px minmax(0, 1fr) 160px; grid-template-areas: 'company details period'; gap: 32px; align-items: start; padding: 32px; }
+.company-name { grid-area: company; width: fit-content; font-weight: 720; line-height: 1.35; letter-spacing: -.018em; }
+a.company-name:hover { text-decoration: underline; text-underline-offset: 4px; }
+.experience-period { grid-area: period; color: var(--muted); font-size: .875rem; }
+.experience-content { grid-area: details; }
+.experience-content h3 { font-size: 1.25rem; line-height: 1.4; font-weight: 650; letter-spacing: -.015em; }
+.experience-content ul { display: grid; gap: 4px; margin-block-start: 12px; padding-inline-start: 20px; color: var(--muted); }
+
+@media (max-width: 1023px) {
+  .experience-card { grid-template-columns: 134px minmax(0, 1fr) 135px; gap: 24px; }
+}
+
+@media (max-width: 759px) {
+  .experience-list { gap: 24px; }
+  .experience-card { grid-template-columns: 1fr; grid-template-areas: 'company' 'period' 'details'; gap: 12px; padding: 28px; }
+  .experience-content { margin-block-start: 4px; }
+}
