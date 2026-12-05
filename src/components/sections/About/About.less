@@ -1,5 +1,7 @@
-.portrait-about { width: min(100% - 40px, 400px); margin-inline-start: 32px; }
-.portrait-about img { height: auto; aspect-ratio: 400 / 480; object-position: center 51%; border-color: var(--tint); }
+@import (reference) '@styles/breakpoints.less';
+
+.portrait-about { width: min(calc(100% - 40px), 400px); margin-inline-start: 32px; }
+.portrait-about img { height: auto; aspect-ratio: 400 / 480; object-position: center 82%; border-color: var(--tint); }
 .portrait-about::before { inset: 40px 40px -32px -32px; }
 
 .about-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: start; }
@@ -7,8 +9,8 @@
 .about-content p { color: var(--muted); }
 .about-content p + p { margin-block-start: 16px; }
 
-@media (max-width: 759px) {
+@media (max-width: @mobile-max) {
   .about-grid { grid-template-columns: minmax(0, 1fr); gap: 48px; }
   .portrait-about::before { inset: 20px -12px -12px; }
-  .portrait-about { justify-self: center; width: min(320px, 100% - 32px); margin-inline-start: 0; }
+  .portrait-about { justify-self: center; width: min(320px, calc(100% - 32px)); margin-inline-start: 0; }
 }

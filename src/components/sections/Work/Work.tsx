@@ -1,8 +1,8 @@
 import { ExternalLink } from 'lucide-react'
-import { projects } from '../../portfolio'
-import { ProjectPreview } from './ProjectPreview'
-import { Section } from '../layout/Section'
-import '../../styles/Work.css'
+import { projects } from '../../../portfolio'
+import { ProjectPreview } from '../ProjectPreview/ProjectPreview'
+import { Section } from '../../layout/Section/Section'
+import './Work.less'
 
 export function Work() {
   return (

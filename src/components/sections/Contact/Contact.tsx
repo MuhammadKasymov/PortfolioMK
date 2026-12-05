@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { Check, Copy, Mail, Phone, Send } from 'lucide-react'
-import { profile } from '../../portfolio'
-import { Section } from '../layout/Section'
-import '../../styles/Contact.css'
+import { profile } from '../../../portfolio'
+import { Section } from '../../layout/Section/Section'
+import './Contact.less'
 
 export function Contact() {
   const [copied, setCopied] = useState<'email' | 'phone' | null>(null)

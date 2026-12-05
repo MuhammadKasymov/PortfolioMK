@@ -3,8 +3,8 @@ import {
   siJest, siMobx, siReact, siRedux, siSass, siStyledcomponents, siTypescript,
   siWebpack,
 } from 'simple-icons'
-import { Section } from '../layout/Section'
-import '../../styles/Skills.css'
+import { Section } from '../../layout/Section/Section'
+import './Skills.less'
 
 const skills = [
   { name: 'JavaScript', icon: siJavascript }, { name: 'TypeScript', icon: siTypescript },

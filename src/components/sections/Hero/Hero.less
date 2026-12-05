@@ -1,3 +1,5 @@
+@import (reference) '@styles/breakpoints.less';
+
 .hero-inner {
   min-height: 360px;
   display: grid;
@@ -27,19 +29,19 @@
 .portrait-hero img { height: 320px; object-position: center 38%; }
 .portrait-hero::before { inset: 40px -40px -40px 40px; }
 
-@media (max-width: 1023px) {
+@media (max-width: @tablet-max) {
   .hero-inner { grid-template-columns: minmax(0, 1fr) 260px; gap: 48px; min-height: 320px; }
-  .portrait-hero { width: min(100% - 32px, 228px); }
+  .portrait-hero { width: min(calc(100% - 32px), 228px); }
   .portrait-hero img { height: 272px; }
   .portrait-hero::before { inset: 32px -32px -32px 32px; }
   .hero-meta, .social-links { margin-block-start: 30px; }
 }
 
-@media (max-width: 759px) {
+@media (max-width: @mobile-max) {
   .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 48px; }
   .hero-content { padding: 0; }
   .hero h1 { font-size: clamp(1.75rem, 8vw, 2.75rem); letter-spacing: -.035em; text-wrap: balance; }
-  .portrait-hero { order: -1; justify-self: center; width: min(240px, 100% - 32px); }
+  .portrait-hero { order: -1; justify-self: center; width: min(240px, calc(100% - 32px)); }
   .portrait-hero img { height: 280px; }
   .portrait-hero::before { inset: 20px -12px -12px; }
   .hero-meta { margin-block-start: 44px; }

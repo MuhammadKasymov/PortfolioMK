@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Menu, Moon, Sun, X } from 'lucide-react'
-import { profile } from '../../portfolio'
-import '../../styles/Header.css'
+import { profile } from '../../../portfolio'
+import './Header.less'
 
 const navigation = [
   { id: 'about', label: 'Обо мне' },

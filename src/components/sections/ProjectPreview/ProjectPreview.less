@@ -1,3 +1,5 @@
+@import (reference) '@styles/breakpoints.less';
+
 .project-visual { display: grid; place-items: center; min-height: 320px; padding: clamp(24px, 4vw, 48px); border-inline-end: 1px solid var(--border); background: var(--visual); }
 .visual-dashboard, .visual-filters { --preview-accent: #5554a9; --preview-ink: #e1e4f0; --preview-tint: #f0f1f8; }
 .visual-filters { --preview-accent: #287c70; --preview-ink: #d6e7e1; --preview-tint: #ecf5f2; }
@@ -31,10 +33,10 @@
 .phone-list i { height: 18px; border-radius: 4px; background: #f1f0fa; }
 .phone-action { min-height: 16px; border-radius: 5px; background: #5755a2; }
 
-@media (max-width: 1023px) {
+@media (max-width: @tablet-max) {
   .project-visual { padding: 24px; }
 }
 
-@media (max-width: 759px) {
+@media (max-width: @mobile-max) {
   .project-visual { min-height: 250px; padding: 24px; border-inline-end: 0; border-block-end: 1px solid var(--border); }
 }

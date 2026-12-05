@@ -7,6 +7,7 @@ const root = path.dirname(fileURLToPath(import.meta.url))
 
 export default (_env, { mode }) => {
   const production = mode === 'production'
+  const styleLoader = production ? MiniCssExtractPlugin.loader : 'style-loader'
 
   return {
     context: root,
@@ -18,7 +19,10 @@ export default (_env, { mode }) => {
       clean: true,
     },
     devtool: production ? false : 'eval-cheap-module-source-map',
-    resolve: { extensions: ['.tsx', '.ts', '.js'] },
+    resolve: {
+      extensions: ['.tsx', '.ts', '.js'],
+      alias: { '@styles': path.join(root, 'src/styles') },
+    },
     module: {
       rules: [
         {
@@ -31,7 +35,11 @@ export default (_env, { mode }) => {
         },
         {
           test: /\.css$/i,
-          use: [production ? MiniCssExtractPlugin.loader : 'style-loader', 'css-loader'],
+          use: [styleLoader, 'css-loader'],
+        },
+        {
+          test: /\.less$/i,
+          use: [styleLoader, 'css-loader', 'less-loader'],
         },
         { test: /\.(jpe?g|woff2?)$/i, type: 'asset/resource' },
       ],

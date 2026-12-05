@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import './Section.less'
 
 export function Section({ id, title, intro, tinted = false, children }: {
   id: string

@@ -1,0 +1,10 @@
+@import (reference) '@styles/breakpoints.less';
+
+.section-tinted { background: var(--tint); }
+.section-heading { display: flex; flex-direction: column; align-items: center; gap: 16px; margin-block-end: 48px; text-align: center; }
+.section-heading > p { max-width: 38rem; color: var(--muted); font-size: 1.25rem; line-height: 1.45; }
+
+@media (max-width: @mobile-max) {
+  .section-heading { margin-block-end: 24px; }
+  .section-heading > p { font-size: 1.125rem; }
+}

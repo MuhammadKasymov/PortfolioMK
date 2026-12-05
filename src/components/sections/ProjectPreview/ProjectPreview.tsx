@@ -1,5 +1,5 @@
-import type { projects } from '../../portfolio'
-import '../../styles/ProjectPreview.css'
+import type { projects } from '../../../portfolio'
+import './ProjectPreview.less'
 
 export function ProjectPreview({ variant }: { variant: (typeof projects)[number]['preview'] }) {
   if (variant === 'mobile') {

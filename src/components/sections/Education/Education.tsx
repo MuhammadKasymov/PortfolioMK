@@ -1,6 +1,6 @@
 import { GraduationCap, Languages } from 'lucide-react'
-import { Section } from '../layout/Section'
-import '../../styles/Education.css'
+import { Section } from '../../layout/Section/Section'
+import './Education.less'
 
 export function Education() {
   return (

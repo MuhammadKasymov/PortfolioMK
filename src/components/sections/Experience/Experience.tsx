@@ -1,6 +1,6 @@
-import { experience } from '../../portfolio'
-import { Section } from '../layout/Section'
-import '../../styles/Experience.css'
+import { experience } from '../../../portfolio'
+import { Section } from '../../layout/Section/Section'
+import './Experience.less'
 
 export function Experience() {
   return (

@@ -1,5 +1,5 @@
-import { profile } from '../../portfolio'
-import '../../styles/Footer.css'
+import { profile } from '../../../portfolio'
+import './Footer.less'
 
 export function Footer() {
   return (
